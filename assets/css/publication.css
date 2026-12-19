@@ -1,49 +1,85 @@
 
+/* Publication entry */
 .publication-entry {
-  margin: 0 0 1.35rem;
-  padding: 0 0 1rem;
-  border-bottom: 1px solid #e5e7eb;
+  margin: 0 0 1.5rem;
+  padding: 0 0 1.2rem;
+  border-bottom: 1px solid #e8edf2;
 }
 
 .publication-citation {
-  line-height: 1.65;
+  line-height: 1.7;
+  color: #344054;
 }
 
+/* Publication metadata */
 .publication-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: .55rem;
-  margin-top: .55rem;
+  gap: 0.65rem;
+  margin-top: 0.65rem;
 }
 
+/* Publication type: blue-grey */
 .publication-type {
   display: inline-block;
-  padding: .18rem .55rem;
-  border-radius: 999px;
-  background: #eef2f7;
-  color: #344054;
-  font-size: .78rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 5px;
+  background: #edf2f7;
+  color: #475569;
+  font-size: 0.78rem;
   font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
+/* Links */
 .publication-links {
   display: inline-flex;
   flex-wrap: wrap;
-  gap: .45rem;
+  gap: 0.55rem;
 }
 
 .publication-button {
-  display: inline-block;
-  padding: .2rem .65rem;
-  border: 1px solid #64748b;
-  border-radius: .3rem;
-  font-size: .8rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.78rem;
   font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+/* DOI: navy blue */
+.publication-button--doi {
+  background: #eaf1fb;
+  color: #174a8b;
+  border: 1px solid #c9d9ef;
+}
+
+.publication-button--doi:hover {
+  background: #174a8b;
+  color: #ffffff;
+  border-color: #174a8b;
   text-decoration: none;
 }
 
-.publication-button:hover,
-.publication-button:focus {
-  text-decoration: underline;
+/* PDF: forest green */
+.publication-button--pdf {
+  background: #e9f5ee;
+  color: #17643b;
+  border: 1px solid #c6e4d1;
+}
+
+.publication-button--pdf:hover {
+  background: #17643b;
+  color: #ffffff;
+  border-color: #17643b;
+  text-decoration: none;
+}
+
+/* Keyboard accessibility */
+.publication-button:focus-visible {
+  outline: 3px solid #94a3b8;
+  outline-offset: 3px;
 }
