@@ -7,4 +7,6 @@ classes: wide
 
 Our publications are automatically generated from our lab's BibTeX database.
 
-{% bibliography %}
+<div class="publications">
+  {% bibliography --group_by year --group_order descending %}
+</div>
