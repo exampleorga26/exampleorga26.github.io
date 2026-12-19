@@ -2,7 +2,7 @@ title: "Your Research Lab Name"
 subtitle: "Advancing Research in [Your Field]"
 email: "contact@yourlab.org"
 description: "Official website of Your Research Lab."
-url: "https://yourusername.github.io"
+url: "https://exampleorga26.github.io"
 baseurl: "" # Leave blank if repo is username.github.io, else "/repo-name"
 
 # Connect to the existing template
