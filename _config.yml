@@ -6,7 +6,8 @@ url: "https://exampleorga26.github.io"
 baseurl: "" # Leave blank if repo is username.github.io, else "/repo-name"
 
 # Connect to the existing template
-remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+#remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+remote_theme: "minimal-mistakes-jekyll"
 minimal_mistakes_skin: "air" # Options: default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
 
 plugins:
