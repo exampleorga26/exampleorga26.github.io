@@ -55,6 +55,12 @@
   border-color: #a10c0c; 
 }
 
+.publication-button--pdf:focus-visible {
+  outline: 2px solid #a10c0c ;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
 /* Keyboard accessibility */
 .publication-button--pdf:focus-visible {
   outline: 3px solid #e8a0a0;
