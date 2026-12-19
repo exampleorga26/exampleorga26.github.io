@@ -25,61 +25,20 @@
   display: inline-block;
   padding: 0.28rem 0.75rem;
   border-radius: 5px;
-  background: #edf2f7;
-  color: #475569;
+  background: #17643b;
+  color: #eaf1fb;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.02em;
 }
 
-/* Links */
-.publication-links {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-}
-
-.publication-button {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.3rem 0.8rem;
-  border-radius: 5px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.2s ease;
-}
-
 /* DOI: navy blue */
 .publication-button--doi {
-  background: #eaf1fb;
-  color: #174a8b;
-  border: 1px solid #c9d9ef;
-}
-
-.publication-button--doi:hover {
   background: #174a8b;
-  color: #ffffff;
-  border-color: #174a8b;
-  text-decoration: none;
+  color: #eaf1fb;
 }
 
-/* PDF: forest green */
 .publication-button--pdf {
-  background: #e9f5ee;
-  color: #17643b;
-  border: 1px solid #c6e4d1;
-}
-
-.publication-button--pdf:hover {
-  background: #17643b;
-  color: #ffffff;
-  border-color: #17643b;
-  text-decoration: none;
-}
-
-/* Keyboard accessibility */
-.publication-button:focus-visible {
-  outline: 3px solid #94a3b8;
-  outline-offset: 3px;
+  background: #e44709;
+  color: #eaf1fb;
 }
