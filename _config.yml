@@ -31,7 +31,7 @@ scholar:
   group_order: descending
   source: ./_bibliography
   bibliography: references.bib
-  bibliography_template: "{{reference}}"
+  bibliography_template: bib
   replace_strings: true
   join_strings: true
   query: "@*"

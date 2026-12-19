@@ -1,0 +1,49 @@
+
+.publication-entry {
+  margin: 0 0 1.35rem;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.publication-citation {
+  line-height: 1.65;
+}
+
+.publication-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-top: .55rem;
+}
+
+.publication-type {
+  display: inline-block;
+  padding: .18rem .55rem;
+  border-radius: 999px;
+  background: #eef2f7;
+  color: #344054;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.publication-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.publication-button {
+  display: inline-block;
+  padding: .2rem .65rem;
+  border: 1px solid #64748b;
+  border-radius: .3rem;
+  font-size: .8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.publication-button:hover,
+.publication-button:focus {
+  text-decoration: underline;
+}

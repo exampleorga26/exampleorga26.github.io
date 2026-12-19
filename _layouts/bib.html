@@ -1,0 +1,36 @@
+
+---
+---
+<div class="publication-entry">
+  <div class="publication-citation">{{ reference }}</div>
+
+  <div class="publication-meta">
+    {% case entry.type %}
+      {% when "article" %}
+        <span class="publication-type">Journal article</span>
+      {% when "inproceedings" %}
+        <span class="publication-type">Conference paper</span>
+      {% when "incollection", "inbook" %}
+        <span class="publication-type">Book chapter</span>
+      {% else %}
+        <span class="publication-type">{{ entry.type | replace: "_", " " | capitalize }}</span>
+    {% endcase %}
+
+    <span class="publication-links">
+      {% if entry.doi %}
+        {% assign clean_doi = entry.doi | remove: "https://doi.org/" | remove: "http://doi.org/" | remove: "http://dx.doi.org/" %}
+        <a class="publication-button publication-button--doi"
+           href="https://doi.org/{{ clean_doi | escape }}"
+           target="_blank"
+           rel="noopener noreferrer">DOI</a>
+      {% endif %}
+
+      {% if entry.pdf %}
+        <a class="publication-button publication-button--pdf"
+           href="{{ entry.pdf | relative_url }}"
+           target="_blank"
+           rel="noopener noreferrer">Download PDF</a>
+      {% endif %}
+    </span>
+  </div>
+</div>

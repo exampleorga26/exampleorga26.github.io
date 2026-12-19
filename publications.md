@@ -5,6 +5,8 @@ permalink: /publications/
 classes: wide
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+
 Our publications are automatically generated from our lab's BibTeX database.
 
 <div class="publications">
