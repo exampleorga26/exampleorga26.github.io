@@ -38,8 +38,25 @@
   padding: 0.28rem 0.75rem;
   border-radius: 5px;
   background: #a10c0c;
+  border-color: #a10c0c;
   color: #eaf1fb;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.02em;
+}
+
+/* Keep PDF button red in all link states */
+.publication-button--pdf:link,
+.publication-button--pdf:visited,
+.publication-button--pdf:active,
+.publication-button--pdf:focus {
+  background: #a10c0c ;
+  color: #eaf1fb; 
+  border-color: #a10c0c; 
+}
+
+/* Keyboard accessibility */
+.publication-button--pdf:focus-visible {
+  outline: 3px solid #e8a0a0;
+  outline-offset: 3px;
 }
