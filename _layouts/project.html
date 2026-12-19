@@ -1,0 +1,28 @@
+---
+layout: single
+---
+
+<div style="margin-bottom: 1.5rem;">
+  <span style="font-size: 0.9em; background: #eef2f6; padding: 4px 10px; border-radius: 12px; font-weight: bold;">
+    Duration: {{ page.duration }}
+  </span>
+</div>
+
+<img src="{{ page.preview | relative_url }}" alt="{{ page.acronym }}" style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 8px; margin-bottom: 2rem;">
+
+<h2>Overview</h2>
+<p><em>{{ page.one_liner }}</em></p>
+
+<h2>Detailed Description</h2>
+{{ content }}
+
+{% if page.outcomes %}
+<h2>Outcomes</h2>
+<ul>
+  {% for outcome in page.outcomes %}
+    <li>{{ outcome }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<p style="margin-top: 2rem;"><a href="{{ '/projects/' | relative_url }}">&larr; Back to all projects</a></p>

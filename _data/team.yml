@@ -1,0 +1,19 @@
+current:
+  - name: "Dr. Jane Doe"
+    role: "Principal Investigator"
+    image: "/assets/images/team/jane-doe.jpg"
+    bio: "Specializes in computational modeling and distributed systems."
+  - name: "John Smith"
+    role: "PhD Candidate"
+    image: "/assets/images/team/john-smith.jpg"
+    bio: "Researching efficient algorithms for edge devices."
+
+alumni:
+  - name: "Dr. Alice Brown"
+    role: "Former Postdoc (2023–2025)"
+    image: "/assets/images/team/alice-brown.jpg"
+    current_position: "Assistant Professor at Example University"
+  - name: "Bob Johnson"
+    role: "MSc Graduate (2024)"
+    image: "/assets/images/team/bob-johnson.jpg"
+    current_position: "Research Engineer at Tech Corp"
