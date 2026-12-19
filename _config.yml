@@ -27,6 +27,8 @@ scholar:
   locale: en
   sort_by: year
   order: descending
+  group_by: year
+  group_order: descending
   source: ./_bibliography
   bibliography: references.bib
   bibliography_template: "{{reference}}"
